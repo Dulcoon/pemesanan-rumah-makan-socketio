@@ -45,7 +45,7 @@ export default function App() {
           />
           <Route path="/cart" element={<Cart />} />
           <Route path="/status" element={<OrderStatus />} />
-          <Route path="/order-history" element={<OrderHistory />} />
+          {/* <Route path="/order-history" element={<OrderHistory />} /> */}
 
           {/* Protected Dashboard Layout */}
           <Route element={<AppLayout />}>
